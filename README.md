@@ -30,6 +30,14 @@ python3 --version
 java -version
 ```
 
+```text
+v22.24.0
+Python 3.13.18
+openjdk version "21.0.13.1" 2026-11-17
+OpenJDK Runtime Environment (build 21.0.13.1+2-1-26.04.1-Ubuntu)
+OpenJDK 64-Bit Server VM (build 21.0.13.1+2-1-26.04.1-Ubuntu, mixed mode, sharing)
+```
+
 ## Run the programs
 
 From the repository root. Each command is followed by the output and exit status it produced; the last runs the source file through the JDK's single-file source launcher, which writes no class file.
@@ -108,8 +116,8 @@ Four tracked files at the repository root: no sub-folders, no build directory an
 
 - `hello.java:1` — `public class Hello {`: a public class in the default (unnamed) package, with no imports. Its name does not match the file name `hello.java`, which is why the source launcher is the working command.
 - `hello.java:2` — the Javadoc behaviour summary: the program prints `Hello, World!` to standard output.
-- `hello.java:3` — `public static void main(String[] args)`: the entry point the JVM launcher calls; `args` belongs to that signature and is never read.
-- `hello.java:4` — `System.out.println("Hello, World!")`: writes the literal and one line terminator. `System` resolves through the implicit `java.lang` import, which is why the file has no import statement.
+- `hello.java:3` — `public static void main(String[] args) {`: the entry point the JVM launcher calls; `args` belongs to that signature and is never read.
+- `hello.java:4` — `System.out.println("Hello, World!");`: writes the literal and one line terminator. `System` resolves through the implicit `java.lang` import, which is why the file has no import statement.
 - `hello.java:5-6` — closing braces for `main` and for the class.
 
 ### `hello.js` — lines 1-19
