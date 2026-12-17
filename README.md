@@ -34,8 +34,6 @@ java -version
 v22.24.0
 Python 3.13.18
 openjdk version "21.0.13.1" 2026-11-17
-OpenJDK Runtime Environment (build 21.0.13.1+2-1-26.04.1-Ubuntu)
-OpenJDK 64-Bit Server VM (build 21.0.13.1+2-1-26.04.1-Ubuntu, mixed mode, sharing)
 ```
 
 ## Run the programs
